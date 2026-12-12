@@ -1,0 +1,17 @@
+/cobolify
+/cobolify-v040
+/cobolify-v03*
+/spotify-api
+*.pyc
+__pycache__/
+.env
+*.bak
+tokens.json
+
+cobolify-v041
+
+/cobolify-v050
+soloist.key
+
+/cobolify-v051
+playback-device.json
